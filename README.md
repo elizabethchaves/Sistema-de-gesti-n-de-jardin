@@ -1,5 +1,5 @@
 Sistema de Gestion de Jardin | Proyecto personal / academico
-°Desarrolle una aplicacion en Python para administrar informacion 
+                                                                                                          °Desarrolle una aplicacion en Python para administrar informacion 
 de un jardin mediante operaciones CRUD(alta, consulta, modificacion
 y eliminacion de registros).
 °Diseñe la logica del sistema para organizar datos relacionados con plantas,
